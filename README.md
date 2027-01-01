@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/mission-patch.svg" alt="Rumbo a producción · Vladimir Zantleifer Barreda, desarrollador de Buenos Aires. VZB-404 · TypeScript, Next.js, VPS y DNS." width="100%" />
+</p>
+
 ## Hola, soy Vladimir
 
 Soy desarrollador de software en [Selis](https://selis.com/) y estudio Ciencias de la Computación en la UBA.
