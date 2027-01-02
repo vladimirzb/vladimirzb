@@ -1,0 +1,49 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="1040" height="84" viewBox="0 0 1040 84" role="img" aria-labelledby="name">
+  <title id="name">Vladimir Zantleifer Barreda</title>
+  <style>
+    :root {
+      --blue: oklch(0.482 0.166 268);
+      --sky: oklch(0.564 0.202 270);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --blue: oklch(0.542 0.253 267);
+        --sky: oklch(0.77 0.117 258);
+      }
+    }
+    stop { stop-color: var(--blue); }
+    stop:nth-child(2) { stop-color: var(--sky); }
+    @media (prefers-reduced-motion: no-preference) {
+      stop { animation: drift 8s ease-in-out infinite; }
+      stop:nth-child(2) { animation-delay: -2.6s; }
+      stop:nth-child(3) { animation-delay: -5.2s; }
+    }
+    :target stop { animation: none; }
+    @keyframes drift {
+      0%, 100% { stop-color: var(--blue); }
+      50% { stop-color: var(--sky); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="wave">
+      <stop offset="0" stop-color="#4766ed"/>
+      <stop offset=".5" stop-color="#89b4ff"/>
+      <stop offset="1" stop-color="#4766ed"/>
+    </linearGradient>
+    <pattern id="ascii" patternUnits="userSpaceOnUse" width="48" height="24">
+      <g font-family="monospace" font-size="6.2" fill="black">
+        <text y="5" textLength="48">#01$++%=.#@:1</text>
+        <text y="11" textLength="48">/.:01=+$x0:=+</text>
+        <text y="17" textLength="48">+%#=0*#1+%@01</text>
+        <text y="23" textLength="48">=1/#:01-&gt;:0*$</text>
+      </g>
+    </pattern>
+    <mask id="texture">
+      <rect width="100%" height="100%" fill="white"/>
+      <rect width="100%" height="100%" fill="url(#ascii)" opacity=".78"/>
+    </mask>
+  </defs>
+  <text x="0" y="72" textLength="1036" lengthAdjust="spacingAndGlyphs"
+    font-family="Inter, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-3"
+    fill="url(#wave)" mask="url(#texture)">Vladimir Zantleifer Barreda</text>
+</svg>

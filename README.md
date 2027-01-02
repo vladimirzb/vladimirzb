@@ -1,27 +1,22 @@
-<p align="center">
-  <img src="./assets/mission-patch.svg" alt="Rumbo a producción · Vladimir Zantleifer Barreda, desarrollador de Buenos Aires. VZB-404 · TypeScript, Next.js, VPS y DNS." width="100%" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/name.svg#still">
+  <img src="./assets/name.svg" alt="Vladimir Zantleifer Barreda" width="100%">
+</picture>
 
-## Hola, soy Vladimir
+Desarrollo sitios web en [Selis](https://selis.com/) y estudio Ciencias de la Computación en la UBA.<br>
+También creo aplicaciones de escritorio y extensiones para VS Code.
 
-Soy desarrollador de software en [Selis](https://selis.com/) y estudio Ciencias de la Computación en la UBA.
+<img src="./assets/stack.svg" alt="TypeScript, React, Next.js, Node.js, Electron y Linux" width="204">
 
-Desarrollé el catálogo web de Selis. Para [4Success](https://4success.com.ar/), una de sus marcas, creé el sitio web, lo desplegué en un VPS y configuré los registros DNS del correo corporativo.
-
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,electron,linux&amp;theme=dark" alt="TypeScript, React, Next.js, Node.js, Electron, Linux" width="224">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stats.svg#still">
+  <img src="./assets/stats.svg" alt="Estrellas, forks, repositorios propios y actividad semanal en GitHub" width="382">
+</picture>
 
 ### Proyectos personales
 
-**[Vault Deduplicate](https://github.com/vladimirzb/VaultDeduplicate)** · Electron, React, TypeScript
+**[Vault Deduplicate](https://github.com/vladimirzb/VaultDeduplicate)** · Compará y combiná entradas duplicadas de Bitwarden. [Ver demo](https://github.com/vladimirzb/VaultDeduplicate#try-the-demo)
 
-Creé esta app de escritorio para comparar y combinar entradas duplicadas de Bitwarden. Podés revisar cada cambio en tu equipo y guardar una nueva copia cifrada. [Ver la demo de 22 segundos](https://github.com/vladimirzb/VaultDeduplicate#try-the-demo)
+**[Extension Folders](https://github.com/vladimirzb/extensionFolders)** · Agrupá extensiones de VS Code por tarea. [Instalar](https://marketplace.visualstudio.com/items?itemName=vladimirzb.extension-folders)
 
-**[Extension Folders](https://github.com/vladimirzb/extensionFolders)** · TypeScript, VS Code API
-
-Agrupá tus extensiones de VS Code por tarea. Podés pasar de una interfaz en React a una API en Python y activar solo las herramientas que necesitás. [Instalar desde el Marketplace](https://marketplace.visualstudio.com/items?itemName=vladimirzb.extension-folders)
-
-**[Google Drive Folder Export](https://github.com/vladimirzb/Google-Drive-Folder-Export-Google-Docs-Converter)** <img src="https://img.shields.io/github/stars/vladimirzb/Google-Drive-Folder-Export-Google-Docs-Converter?style=flat&amp;label=%E2%98%85&amp;labelColor=1f2937&amp;color=3055ff" alt="Estrellas en GitHub" height="18" align="middle">
-
-Armé una pequeña herramienta con Google Apps Script para exportar carpetas de Drive. Convierte los archivos de Google Docs a PDF o Markdown y conserva la estructura de subcarpetas.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:3055ff,55:5380ff,100:83baff" alt="" width="100%">
+**[Google Drive Folder Export](https://github.com/vladimirzb/Google-Drive-Folder-Export-Google-Docs-Converter)** · Exportá carpetas de Drive y convertí documentos a PDF o Markdown.
