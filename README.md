@@ -1,14 +1,10 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/name.svg#still">
-  <img src="./assets/name.svg" alt="Vladimir Zantleifer Barreda" width="100%">
+  <img src="./assets/name.gif" alt="Vladimir Zantleifer Barreda" width="100%">
 </picture>
 
 Desarrollo sitios web en [Selis](https://selis.com/) y estudio Ciencias de la Computación en la UBA.<br>
 También creo aplicaciones de escritorio y extensiones para VS Code.
-
-```
-trabajo@vladimail.com
-```
 
 <img src="./assets/stack.svg" alt="TypeScript, React, Next.js, Node.js, Electron y Linux" width="204">
 
@@ -24,3 +20,9 @@ trabajo@vladimail.com
 **[Extension Folders](https://github.com/vladimirzb/extensionFolders)** · Agrupá extensiones de VS Code por tarea. [Instalar](https://marketplace.visualstudio.com/items?itemName=vladimirzb.extension-folders)
 
 **[Google Drive Folder Export](https://github.com/vladimirzb/Google-Drive-Folder-Export-Google-Docs-Converter)** · Exportá carpetas de Drive y convertí documentos a PDF o Markdown.
+
+### Contacto
+
+```
+trabajo@vladimail.com
+```
