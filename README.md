@@ -6,6 +6,10 @@
 Desarrollo sitios web en [Selis](https://selis.com/) y estudio Ciencias de la Computación en la UBA.<br>
 También creo aplicaciones de escritorio y extensiones para VS Code.
 
+```
+trabajo@vladimail.com
+```
+
 <img src="./assets/stack.svg" alt="TypeScript, React, Next.js, Node.js, Electron y Linux" width="204">
 
 <picture>
